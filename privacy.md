@@ -1,3 +1,5 @@
+---
+---
 # Workout Robot Privacy Notice (test)
 
 Workout Robot lets you enter workouts, weights, meals, hydration, recovery notes, calendar entries and profile details. The app uses them to provide plans, show progress and estimate ranks.
